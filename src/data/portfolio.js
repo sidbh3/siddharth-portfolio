@@ -8,7 +8,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/siddharth-bhatia-a222b9199/",
   github: "https://github.com/sidbh3",
   leetcode: "https://leetcode.com/u/siddharthbhatia27",
-  availability: "Serving notice — Available from 2 Dec 2026",
+  availability: "Available immediately — open to relocation",
   summary:
     "MERN Stack Developer with 2.5+ years building scalable, production-grade web applications with React, Node.js, Express and MongoDB — plus TypeScript, Redis and RabbitMQ. Strong in REST API design, microservices, JWT auth, RBAC, real-time systems and performance optimisation. Delivered 3 enterprise applications for startup and Indian Air Force (IAF) clients, improving API response times by 35% and reducing MongoDB query time by 40%.",
 };
@@ -51,7 +51,7 @@ export const experience = [
   {
     role: "Full Stack Developer (MERN Stack)",
     company: "Ekvayu Tech Pvt. Ltd.",
-    period: "Jul 2024 — Present",
+    period: "Jul 2024 — Dec 2026",
     location: "Noida, India",
     points: [
       "Delivered 3 production-grade enterprise applications for startup and defence (IAF) clients using React, Node.js, Express, MongoDB and Redis.",
@@ -65,6 +65,51 @@ export const experience = [
 ];
 
 export const projects = [
+  {
+    title: "InsureHub — Insurance Marketplace & Management Platform",
+    stack: ["React", "Vite", "Redux Toolkit", "Node.js", "Express.js", "MongoDB Atlas", "JWT", "Razorpay"],
+    description:
+      "A Policybazaar-inspired insurance marketplace: compare 18 plans across 5 providers, get multi-step quotes, buy with a full purchase flow, and manage policies, renewals and claims from role-based dashboards.",
+    highlights: [
+      "Compare up to 3 plans side by side with filters, premium calculators, and multi-step quote forms for Health, Car, Bike, Life and Travel",
+      "JWT access + refresh tokens with Customer / Admin / Agent roles — each dashboard sees only its own policies, claims and quotations",
+      "Live MongoDB Atlas database with auto-seeding, a Help centre with 24 searchable FAQs, and InsureBot, a chatbot that answers from the live plan catalogue",
+    ],
+    metric: "18",
+    metricLabel: "plans across 5 providers",
+    live: "https://insurehub-gules.vercel.app",
+    code: "https://github.com/sidbh3/insurehub",
+  },
+  {
+    title: "ViralLens — Chat With Your Documents (RAG)",
+    stack: ["Next.js", "Node.js", "PostgreSQL", "pgvector", "DeepSeek LLM", "Local Embeddings", "TypeScript"],
+    description:
+      "A production-minded RAG app: sign up, upload PDFs and documents, then chat with them and get answers grounded in the source text with page-level citations.",
+    highlights: [
+      "Multi-document retrieval with per-document caps — comparative questions answer across documents, and the app abstains when the answer is not in the documents",
+      "Embeddings run locally in the backend (Xenova/all-MiniLM-L6-v2, 384 dims) — no embedding API key needed; chat via DeepSeek",
+      "Versioned uploads, cross-user isolation, and deletion verified end-to-end; deployed on Vercel + Render with PostgreSQL",
+    ],
+    metric: "22/22",
+    metricLabel: "automated tests passing",
+    live: "https://virallens-mu.vercel.app",
+    code: "https://github.com/sidbh3/virallens",
+  },
+  {
+    title: "Uber Clone — Ride-Booking App",
+    stack: ["React", "Express.js", "Node.js", "Socket.io", "RBAC", "OTP"],
+    description:
+      "A full ride-booking flow built from scratch: register as a rider, driver or admin, book a ride, pay before the trip starts, and message the driver live.",
+    highlights: [
+      "Login-first flow with role-based access — rider books & pays, driver accepts & earns, admin sees all users, trips & revenue",
+      "Book → pay with UPI, card or cash (fare + 5% GST, transaction ID) — the trip starts only after payment",
+      "Live driver chat over WebSocket, an AI help agent, and OTP email verification on login & register",
+    ],
+    metric: "3",
+    metricLabel: "roles — rider, driver, admin",
+    live: "https://uber-mu-eight.vercel.app",
+    code: "https://github.com/sidbh3/uber",
+  },
   {
     title: "Vora — Framework Compliance Management Platform",
     stack: ["Node.js", "Express.js", "MongoDB", "RabbitMQ", "Redis", "WebSockets"],
